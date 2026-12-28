@@ -12,6 +12,16 @@
 
 A userscript for turning a Google Business Profile Knowledge Panel into a structured research workbench. The current checked-in v13 script declares **version 13.2**. Start on a Google Search business Knowledge Panel; Maps support is more limited, as detailed below.
 
+## Check a record before sharing
+
+| Check | How to review it |
+| --- | --- |
+| Identity | Match the displayed business name and location, especially for chains. |
+| Missing fields | Leave absent values unconfirmed. A missing field can reflect the page layout. |
+| Generated links | Label these as shortcuts. A constructed URL is not proof that a profile exists. |
+
+Record the page type, review date and script version alongside the export. Compare [output choices](#choose-an-output) and [known limitations](#known-limitations) before combining records from different views.
+
 ## Your first useful export
 
 1. Follow [Install](#install) with Tampermonkey or Violentmonkey, using the **v13 file in this repository**.
